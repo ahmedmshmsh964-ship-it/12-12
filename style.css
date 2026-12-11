@@ -262,8 +262,10 @@ h1 {
 
 .letter-content {
     position: relative;
-    background:
-        linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 248, 251, 0.96));
+    background: linear-gradient(
+        rgba(255, 255, 255, 0.94),
+        rgba(255, 248, 251, 0.96)
+    );
     border: 1px solid #f3c5d5;
     border-radius: 22px;
     padding: 35px 30px;
@@ -277,8 +279,6 @@ h1 {
     animation: letterAppear 0.8s ease;
 }
 
-/* شكل الكلام داخل الرسالة */
-
 .letter-content p {
     font-family: 'Amiri', 'Cairo', Tahoma, serif;
     font-size: 23px;
@@ -289,8 +289,6 @@ h1 {
     white-space: pre-wrap;
     overflow-wrap: break-word;
 }
-
-/* إخفاء الرسالة قبل فتح الظرف */
 
 .letter-content[hidden] {
     display: none;
@@ -411,6 +409,140 @@ footer span {
     }
 }
 
+/* شاشة العد التنازلي */
+
+.countdown-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+    background: linear-gradient(135deg, #ffe4ec, #fff0f5, #ffd6e2);
+}
+
+.countdown-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 38px 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid white;
+    border-radius: 28px;
+    box-shadow: 0 15px 45px rgba(180, 75, 112, 0.18);
+    backdrop-filter: blur(8px);
+}
+
+.countdown-heart {
+    font-size: 55px;
+    margin-bottom: 12px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.countdown-small {
+    color: #d65b82;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.countdown-card h1 {
+    margin: 12px 0;
+    color: #c74370;
+    font-size: 27px;
+}
+
+.countdown-description,
+.countdown-note {
+    color: #89566b;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.countdown-timer {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin: 28px 0 20px;
+}
+
+.time-box {
+    padding: 15px 5px;
+    background: #fff0f5;
+    border: 1px solid #f7d3df;
+    border-radius: 16px;
+}
+
+.time-box span {
+    display: block;
+    color: #c74370;
+    font-size: 30px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    display: block;
+    margin-top: 5px;
+    color: #a65b76;
+    font-size: 13px;
+}
+
+.password-toggle,
+.password-area button {
+    border: none;
+    border-radius: 25px;
+    padding: 12px 22px;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #e75d88, #c94370);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.password-toggle:hover,
+.password-area button:hover {
+    transform: translateY(-2px);
+}
+
+.password-area {
+    margin-top: 15px;
+}
+
+.password-area input {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #edb6c9;
+    border-radius: 14px;
+    outline: none;
+    background: white;
+    color: #71394e;
+    font-family: inherit;
+    font-size: 15px;
+    text-align: center;
+}
+
+.password-area input:focus {
+    border-color: #d94f7c;
+    box-shadow: 0 0 0 3px rgba(217, 79, 124, 0.12);
+}
+
+.password-area button {
+    margin-top: 12px;
+}
+
+.password-error {
+    margin-top: 10px;
+    color: #c62850;
+    font-size: 13px;
+}
+
 /* الموبايل */
 
 @media (max-width: 600px) {
@@ -471,5 +603,31 @@ footer span {
     .nav-btn {
         padding: 12px 20px;
         font-size: 14px;
+    }
+}
+
+@media (max-width: 400px) {
+    .countdown-card {
+        padding: 30px 15px;
+    }
+
+    .countdown-card h1 {
+        font-size: 23px;
+    }
+
+    .countdown-timer {
+        gap: 6px;
+    }
+
+    .time-box {
+        padding: 12px 3px;
+    }
+
+    .time-box span {
+        font-size: 24px;
+    }
+
+    .time-box small {
+        font-size: 11px;
     }
 }
