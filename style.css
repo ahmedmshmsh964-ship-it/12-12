@@ -1,0 +1,475 @@
+
+/* الخطوط العربية */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', Tahoma, Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe4ec, #fff0f5, #ffd6e2);
+    color: #71394e;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* العنوان العلوي */
+
+.site-header {
+    text-align: center;
+    padding: 35px 15px 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.date {
+    font-size: 34px;
+    font-weight: 800;
+    color: #d94f7c;
+    letter-spacing: 2px;
+}
+
+.date span {
+    color: #ed6b91;
+}
+
+.site-header p {
+    margin-top: 8px;
+    color: #a65b76;
+    font-size: 15px;
+}
+
+/* مساحة الموقع */
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 20px auto 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.page {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+/* الكروت */
+
+.card {
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 28px;
+    padding: 38px 28px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(180, 75, 112, 0.13);
+    backdrop-filter: blur(8px);
+}
+
+.hero {
+    padding: 60px 25px;
+}
+
+.big-heart {
+    color: #e85d87;
+    font-size: 78px;
+    margin-bottom: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.small-title {
+    color: #d65b82;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: #c74370;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.intro,
+.section-description {
+    color: #89566b;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.decoration {
+    color: #e77a9c;
+    font-size: 25px;
+    margin-top: 25px;
+}
+
+/* أزرار التنقل */
+
+.page-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.nav-btn {
+    border: none;
+    background: linear-gradient(135deg, #e75d88, #c94370);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(201, 67, 112, 0.2);
+    transition: 0.25s;
+}
+
+.nav-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(201, 67, 112, 0.3);
+}
+
+.nav-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* معرض الصور */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+    align-items: start;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    display: block;
+    border-radius: 18px;
+    border: 4px solid white;
+    box-shadow: 0 6px 18px rgba(180, 75, 112, 0.13);
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.025);
+}
+
+/* الفيديوهات */
+
+.video-container {
+    width: 100%;
+    margin: 25px auto 0;
+    padding: 15px;
+    border-radius: 22px;
+    background: #fff0f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+}
+
+.video-container video {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    border-radius: 16px;
+    background: #f9d7e3;
+    box-shadow: 0 6px 18px rgba(180, 75, 112, 0.12);
+}
+
+/* صفحة الرسالة */
+
+.letter-card {
+    padding: 40px 30px;
+}
+
+.letter-card h1 {
+    margin-bottom: 12px;
+}
+
+.envelope {
+    position: relative;
+    width: 220px;
+    height: 145px;
+    margin: 35px auto 15px;
+    border: none;
+    border-radius: 10px;
+    background: #e8799b;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 10px 25px rgba(201, 67, 112, 0.2);
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 110px solid transparent;
+    border-right: 110px solid transparent;
+    border-top: 75px solid #f5a3bb;
+}
+
+.envelope:hover {
+    transform: translateY(-5px);
+}
+
+.envelope-heart {
+    position: relative;
+    z-index: 1;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.envelope-text {
+    position: relative;
+    z-index: 1;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ورقة الرسالة */
+
+.letter-content {
+    position: relative;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 248, 251, 0.96));
+    border: 1px solid #f3c5d5;
+    border-radius: 22px;
+    padding: 35px 30px;
+    margin-top: 30px;
+    min-height: 180px;
+    text-align: right;
+    color: #704052;
+    box-shadow:
+        0 10px 30px rgba(180, 75, 112, 0.10),
+        inset 0 0 25px rgba(245, 198, 213, 0.15);
+    animation: letterAppear 0.8s ease;
+}
+
+/* شكل الكلام داخل الرسالة */
+
+.letter-content p {
+    font-family: 'Amiri', 'Cairo', Tahoma, serif;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 2.1;
+    letter-spacing: 0.2px;
+    text-align: right;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+/* إخفاء الرسالة قبل فتح الظرف */
+
+.letter-content[hidden] {
+    display: none;
+}
+
+/* القلوب المتحركة */
+
+.floating-hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.floating-hearts span {
+    position: absolute;
+    bottom: -50px;
+    color: rgba(224, 91, 136, 0.2);
+    font-size: 25px;
+    animation: floatUp 12s linear infinite;
+}
+
+.floating-hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-hearts span:nth-child(2) {
+    left: 25%;
+    animation-delay: 3s;
+}
+
+.floating-hearts span:nth-child(3) {
+    left: 45%;
+    animation-delay: 6s;
+}
+
+.floating-hearts span:nth-child(4) {
+    left: 65%;
+    animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(5) {
+    left: 80%;
+    animation-delay: 5s;
+}
+
+.floating-hearts span:nth-child(6) {
+    left: 92%;
+    animation-delay: 8s;
+}
+
+/* نهاية الموقع */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #a65b76;
+    font-size: 14px;
+    position: relative;
+    z-index: 1;
+}
+
+footer span {
+    color: #e75d88;
+}
+
+/* الحركات */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* الموبايل */
+
+@media (max-width: 600px) {
+    .site-header {
+        padding-top: 25px;
+    }
+
+    .date {
+        font-size: 29px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .card {
+        padding: 28px 18px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: auto;
+        max-height: 500px;
+    }
+
+    .video-container {
+        padding: 10px;
+    }
+
+    .video-container video {
+        max-width: 100%;
+        max-height: 70vh;
+    }
+
+    .letter-card {
+        padding: 28px 16px;
+    }
+
+    .letter-content {
+        padding: 25px 18px;
+        margin-top: 22px;
+    }
+
+    .letter-content p {
+        font-size: 21px;
+        line-height: 2;
+    }
+
+    .nav-btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
