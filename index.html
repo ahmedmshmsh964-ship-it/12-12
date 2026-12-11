@@ -1,135 +1,162 @@
 
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffe4ec">
-
-    <title>12/12 ❤️</title>
-
+    <title>12 / 12 ❤️</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- القلوب المتحركة في الخلفية -->
-    <div class="floating-hearts" aria-hidden="true">
-        <span>♥</span>
-        <span>♡</span>
-        <span>♥</span>
-        <span>♡</span>
-        <span>♥</span>
-        <span>♡</span>
+    <!-- شاشة العد التنازلي -->
+    <div id="countdownGate" class="countdown-gate" dir="rtl">
+        <div class="countdown-card">
+            <div class="countdown-heart">❤️</div>
+            <p class="countdown-small">في حكاية حلوة مستنياكي</p>
+
+            <h1>لسه شوية على يومنا المميز ✨</h1>
+
+            <p class="countdown-description">
+                كل حاجة هتكون جاهزة يوم 12 / 12
+            </p>
+
+            <div class="countdown-timer">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>يوم</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>ساعة</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>دقيقة</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>ثانية</small>
+                </div>
+            </div>
+
+            <p class="countdown-note">
+                مستنيين اللحظة الحلوة ❤️
+            </p>
+
+            <button type="button" id="showPasswordButton" class="password-toggle">
+                عندي كلمة سر للمعاينة
+            </button>
+
+            <div id="passwordArea" class="password-area" hidden>
+                <input
+                    type="password"
+                    id="earlyPassword"
+                    placeholder="اكتب كلمة السر"
+                    autocomplete="off"
+                >
+
+                <button type="button" id="passwordSubmit">
+                    افتح الموقع
+                </button>
+
+                <p id="passwordError" class="password-error" hidden>
+                    كلمة السر مش صحيحة، جرّب تاني.
+                </p>
+            </div>
+        </div>
     </div>
 
 
-    <!-- العنوان -->
+    <!-- القلوب المتحركة -->
+    <div class="floating-hearts">
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+    </div>
+
+
+    <!-- العنوان العلوي -->
     <header class="site-header">
         <div class="date">12 / 12 <span>❤️</span></div>
         <p>يوم مميز وحكاية مميزة ✨</p>
     </header>
 
 
+    <!-- صفحات الموقع -->
     <main class="container">
 
-        <!-- الصفحة الأولى: الرئيسية -->
-        <section class="page active" id="home">
+        <!-- الصفحة الأولى -->
+        <section class="page active">
+            <div class="card hero">
+                <div class="big-heart">❤️</div>
 
-            <div class="hero card">
-
-                <div class="big-heart">♥</div>
-
-                <p class="small-title">
-                    في يوم مميز زي ده... 🌷
-                </p>
+                <p class="small-title">حكاية بدأت وبقت أجمل حاجة</p>
 
                 <h1>إلى بنوتي ❤️</h1>
 
                 <p class="intro">
-                    مكان صغير فيه حاجات كتير مميزة 💗
+                    في يوم مميز زي ده، حبيت أعملك حاجة بسيطة
+                    تفكرك قد إيه إنتِ مميزة عندي.
+                    <br>
+                    وكل صورة وكل كلمة هنا ليها حكاية حلوة ❤️
                 </p>
 
-                <div class="decoration">♡　♥　♡</div>
-
+                <div class="decoration">🌷 ✨ 💗</div>
             </div>
 
             <div class="page-nav">
-                <button class="nav-btn" data-prev disabled>
-                    السابق
-                </button>
-
-                <button class="nav-btn" data-next>
-                    التالي ←
-                </button>
+                <button class="nav-btn" data-prev disabled>السابق</button>
+                <button class="nav-btn" data-next>التالي ❤️</button>
             </div>
-
         </section>
 
 
-
-        <!-- الصفحة الثانية: الصور -->
-        <section class="page" id="photos">
-
+        <!-- صفحة الصور -->
+        <section class="page">
             <div class="card">
-
-                <p class="small-title">
-                    شوية لحظات حلوة 🌸
-                </p>
-
-                <h1>معرض الصور 📸</h1>
+                <h1>صور وذكريات ❤️</h1>
 
                 <p class="section-description">
-                    صور وذكريات تستاهل تفضل موجودة ❤️
+                    شوية صور وذكريات حلوة 💗
                 </p>
 
                 <div class="gallery">
-
-                    <img src="images/photo1.jpg" alt="صورة 1">
-                    <img src="images/photo2.jpg" alt="صورة 2">
-                    <img src="images/photo3.jpg" alt="صورة 3">
-                    <img src="images/photo4.jpg" alt="صورة 4">
-                    <img src="images/photo5.jpg" alt="صورة 5">
-                    <img src="images/photo6.jpg" alt="صورة 6">
-                    <img src="images/photo7.jpg" alt="صورة 7">
-                    <img src="images/photo8.jpg" alt="صورة 8">
-
+                    <img src="images/photo1.jpg" alt="ذكرى 1">
+                    <img src="images/photo2.jpg" alt="ذكرى 2">
+                    <img src="images/photo3.jpg" alt="ذكرى 3">
+                    <img src="images/photo4.jpg" alt="ذكرى 4">
+                    <img src="images/photo5.jpg" alt="ذكرى 5">
+                    <img src="images/photo6.jpg" alt="ذكرى 6">
+                    <img src="images/photo7.jpg" alt="ذكرى 7">
+                    <img src="images/photo8.jpg" alt="ذكرى 8">
                 </div>
-
             </div>
 
             <div class="page-nav">
-                <button class="nav-btn" data-prev>
-                    السابق
-                </button>
-
-                <button class="nav-btn" data-next>
-                    التالي ←
-                </button>
+                <button class="nav-btn" data-prev>السابق</button>
+                <button class="nav-btn" data-next>التالي ❤️</button>
             </div>
-
         </section>
 
 
-
-        <!-- الصفحة الثالثة: الفيديوهات -->
-        <section class="page" id="video">
-
+        <!-- صفحة الفيديوهات -->
+        <section class="page">
             <div class="card">
-
-                <p class="small-title">
-                    لحظات تستاهل تتشاف 🎀
-                </p>
-
-                <h1>الفيديوهات 🎬</h1>
+                <h1>لحظات حلوة 🎥</h1>
 
                 <p class="section-description">
-                    شوية لحظات حبيت أجمعها هنا 💕
+                    فيديوهات صغيرة لذكريات كبيرة ❤️
                 </p>
 
                 <div class="video-container">
-
                     <video controls playsinline preload="metadata">
                         <source src="videos/video1.mp4" type="video/mp4">
                         المتصفح لا يدعم تشغيل الفيديو.
@@ -144,59 +171,31 @@
                         <source src="videos/video3.mp4" type="video/mp4">
                         المتصفح لا يدعم تشغيل الفيديو.
                     </video>
-
                 </div>
-
             </div>
 
             <div class="page-nav">
-                <button class="nav-btn" data-prev>
-                    السابق
-                </button>
-
-                <button class="nav-btn" data-next>
-                    التالي ←
-                </button>
+                <button class="nav-btn" data-prev>السابق</button>
+                <button class="nav-btn" data-next>التالي ❤️</button>
             </div>
-
         </section>
 
 
-
-        <!-- الصفحة الرابعة: الرسالة -->
-        <section class="page" id="letter">
-
+        <!-- صفحة الرسالة -->
+        <section class="page">
             <div class="card letter-card">
-
-                <p class="small-title">
-                    وآخر حاجة... 💗
-                </p>
-
-                <h1>رسالة ليكي 💌</h1>
+                <h1>رسالة ليكي ❤️</h1>
 
                 <p class="section-description">
-                    اضغطي على الظرف علشان تفتحي رسالتك ❤️
+                    في حاجة صغيرة مستنياكي تفتحيها 💌
                 </p>
 
-
-                <!-- الظرف -->
-                <button
-                    class="envelope"
-                    id="openLetter"
-                    aria-label="افتحي الرسالة">
-
-                    <span class="envelope-heart">♥</span>
-
-                    <span class="envelope-text">
-                        افتحي الرسالة 💌
-                    </span>
-
+                <button class="envelope" id="openLetter">
+                    <span class="envelope-heart">❤️</span>
+                    <span class="envelope-text">افتحي الرسالة</span>
                 </button>
 
-
-                <!-- محتوى الرسالة -->
                 <div class="letter-content" id="letterContent" hidden>
-
                     <p>
 مش عارف أقول إيه... 🥹
 
@@ -210,37 +209,20 @@
 
 ربنا يخليكي ليا يا حبيبتي، ويديمك نعمة في حياتي، يا أحلى حاجة في حياتي ❤️🌷
                     </p>
-
-                    <div class="decoration">
-                        ♡　♥　♡
-                    </div>
-
                 </div>
-
             </div>
 
             <div class="page-nav">
-                <button class="nav-btn" data-prev>
-                    السابق
-                </button>
-
-                <button class="nav-btn" data-next disabled>
-                    التالي ←
-                </button>
+                <button class="nav-btn" data-prev>السابق</button>
+                <button class="nav-btn" data-next disabled>التالي</button>
             </div>
-
         </section>
 
     </main>
 
 
-    <!-- نهاية الموقع -->
     <footer>
-        <p>
-            صُنع بكل حب
-            <span>♥</span>
-            12/12 ❤️
-        </p>
+        صُنع بكل حب <span>♥</span> 12/12 ❤️
     </footer>
 
 
